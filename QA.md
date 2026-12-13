@@ -17,3 +17,7 @@ First failure test withheld cached W001 but browser retained it, so that attempt
 Malformed1abcnativeinput rejected; replaced20validvalues recovered; editingafteranalysis hid diagnosis/export and requested reanalysis. Actual downloaded localJSON compared:20exactvalues, exploratorykind, nullheldoutscore. Note/controller/scienceexportsdo not makeauthorbenchmarkclaims. No natural timing/GPUschedulerinferenceperformed. No motion beyond user-triggered scrolling; no OS-motion test claim.
 
 Remaining manual gaps: spoken reader, fullkeyboardsequence,200%zoom,print,contrastcomputedagainstallrenderedstates. Defaultfocus/keyboardReturn and real export observed, not blanketaccessibilitycertification. UIguidancepartiallyapplied;fullskill/fullthemeconformanceunclaimed. No emails sent.
+
+## First CI portability failure
+
+Run49152585747 at0206810failed on Linux at frozen checker exact sample-regeneration equality, before publication. Mac passes exact equality; platform libm results require tolerance. Original check.py, FREEZE.json and all first/fresh scientific results remain unchanged. check_portable.py is exactly the frozen checker with ONLY regenerated-sample equality replaced by2e-15relative/absolute tolerance. Release validator asserts this exact source derivation; every quantile, guard, prediction and score check remains unchanged. Savedfirst/fresh byte-equality stays mandatory. This is a portability check, not a rerun/tuning/amendment of scientific outcomes. Full local original checker still passes.

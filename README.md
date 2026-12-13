@@ -21,7 +21,7 @@ Reproduce into a new directory:
 
 ```sh
 python3 collect.py /tmp/tail-window-new-run
-python3 check.py /tmp/tail-window-new-run
+python3 check_portable.py /tmp/tail-window-new-run
 ```
 
 The collector refuses to overwrite output. Original first and fresh collections are preserved and byte-identical. The independent checker imports no collector code and verifies375,360saved observations,120fits/windows, scores, unit conversions and12priority-pair illustrations. The browser math is compared with all120saved diagnostics and2,400predictions.
@@ -31,3 +31,5 @@ The collector refuses to overwrite output. Original first and fresh collections 
 Authored scalar calibration data, not production traces or a SGLang/GPU serving reproduction. The full16-page publisher paper was read; selected upstream code boundaries are in [PAPER_READ_LEDGER.md](PAPER_READ_LEDGER.md). The main equation and appendix pseudocode differ, while the pinned actual implementation uses a different documented ratio controller. [SOURCE_INTERPRETATION.md](SOURCE_INTERPRETATION.md) separates them. Standard regression and empirical survival are established methods.
 
 No original source PDFs or author code are redistributed. Independent project by Harsh Kashyap; no affiliation or endorsement implied. Native checks and explicit remaining manual gaps: [QA.md](QA.md). Public deployment status must be established from its release evidence; a local build alone is not a hosted verification.
+
+Linux/macOS math-library rounding can differ in the last bits of inverse-transform samples. The sealed original checker is retained; the release also validates a strictly derived portable checker with2e-15sample-regeneration tolerance. Saved first/fresh files must still match exactly. See QA.md for the preserved first CI failure.
