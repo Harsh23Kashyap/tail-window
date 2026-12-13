@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "W001",
+    "family": "exponential",
+    "seed_index": 0,
+    "n": 256,
+    "train_seed": 841000,
+    "test_seed": 5841000,
+    "test_n": 2000
+  },
+  {
+    "id": "W002",
+    "family": "exponential",
+    "seed_index": 0,
+    "n": 2000,
+    "train_seed": 841001,
+    "test_seed": 5841001,
+    "test_n": 2000
+  },
+  {
+    "id": "W003",
+    "family": "exponential",
+    "seed_index": 1,
+    "n": 256,
+    "train_seed": 841100,
+    "test_seed": 5841100,
+    "test_n": 2000
+  },
+  {
+    "id": "W004",
+    "family": "exponential",
+    "seed_index": 1,
+    "n": 2000,
+    "train_seed": 841101,
+    "test_seed": 5841101,
+    "test_n": 2000
+  },
+  {
+    "id": "W005",
+    "family": "exponential",
+    "seed_index": 2,
+    "n": 256,
+    "train_seed": 841200,
+    "test_seed": 5841200,
+    "test_n": 2000
+  },
+  {
+    "id": "W006",
+    "family": "exponential",
+    "seed_index": 2,
+    "n": 2000,
+    "train_seed": 841201,
+    "test_seed": 5841201,
+    "test_n": 2000
+  },
+  {
+    "id": "W007",
+    "family": "exponential",
+    "seed_index": 3,
+    "n": 256,
+    "train_seed": 841300,
+    "test_seed": 5841300,
+    "test_n": 2000
+  },
+  {
+    "id": "W008",
+    "family": "exponential",
+    "seed_index": 3,
+    "n": 2000,
+    "train_seed": 841301,
+    "test_seed": 5841301,
+    "test_n": 2000
+  },
+  {
+    "id": "W009",
+    "family": "exponential",
+    "seed_index": 4,
+    "n": 256,
+    "train_seed": 841400,
+    "test_seed": 5841400,
+    "test_n": 2000
+  },
+  {
+    "id": "W010",
+    "family": "exponential",
+    "seed_index": 4,
+    "n": 2000,
+    "train_seed": 841401,
+    "test_seed": 5841401,
+    "test_n": 2000
+  },
+  {
+    "id": "W011",
+    "family": "exponential",
+    "seed_index": 5,
+    "n": 256,
+    "train_seed": 841500,
+    "test_seed": 5841500,
+    "test_n": 2000
+  },
+  {
+    "id": "W012",
+    "family": "exponential",
+    "seed_index": 5,
+    "n": 2000,
+    "train_seed": 841501,
+    "test_seed": 5841501,
+    "test_n": 2000
+  },
+  {
+    "id": "W013",
+    "family": "exponential",
+    "seed_index": 6,
+    "n": 256,
+    "train_seed": 841600,
+    "test_seed": 5841600,
+    "test_n": 2000
+  },
+  {
+    "id": "W014",
+    "family": "exponential",
+    "seed_index": 6,
+    "n": 2000,
+    "train_seed": 841601,
+    "test_seed": 5841601,
+    "test_n": 2000
+  },
+  {
+    "id": "W015",
+    "family": "exponential",
+    "seed_index": 7,
+    "n": 256,
+    "train_seed": 841700,
+    "test_seed": 5841700,
+    "test_n": 2000
+  },
+  {
+    "id": "W016",
+    "family": "exponential",
+    "seed_index": 7,
+    "n": 2000,
+    "train_seed": 841701,
+    "test_seed": 5841701,
+    "test_n": 2000
+  },
+  {
+    "id": "W017",
+    "family": "exponential",
+    "seed_index": 8,
+    "n": 256,
+    "train_seed": 841800,
+    "test_seed": 5841800,
+    "test_n": 2000
+  },
+  {
+    "id": "W018",
+    "family": "exponential",
+    "seed_index": 8,
+    "n": 2000,
+    "train_seed": 841801,
+    "test_seed": 5841801,
+    "test_n": 2000
+  },
+  {
+    "id": "W019",
+    "family": "exponential",
+    "seed_index": 9,
+    "n": 256,
+    "train_seed": 841900,
+    "test_seed": 5841900,
+    "test_n": 2000
+  },
+  {
+    "id": "W020",
+    "family": "exponential",
+    "seed_index": 9,
+    "n": 2000,
+    "train_seed": 841901,
+    "test_seed": 5841901,
+    "test_n": 2000
+  },
+  {
+    "id": "W021",
+    "family": "exponential",
+    "seed_index": 10,
+    "n": 256,
+    "train_seed": 842000,
+    "test_seed": 5842000,
+    "test_n": 2000
+  },
+  {
+    "id": "W022",
+    "family": "exponential",
+    "seed_index": 10,
+    "n": 2000,
+    "train_seed": 842001,
+    "test_seed": 5842001,
+    "test_n": 2000
+  },
+  {
+    "id": "W023",
+    "family": "exponential",
+    "seed_index": 11,
+    "n": 256,
+    "train_seed": 842100,
+    "test_seed": 5842100,
+    "test_n": 2000
+  },
+  {
+    "id": "W024",
+    "family": "exponential",
+    "seed_index": 11,
+    "n": 2000,
+    "train_seed": 842101,
+    "test_seed": 5842101,
+    "test_n": 2000
+  },
+  {
+    "id": "W025",
+    "family": "shifted_exponential",
+    "seed_index": 0,
+    "n": 256,
+    "train_seed": 851000,
+    "test_seed": 5851000,
+    "test_n": 2000
+  },
+  {
+    "id": "W026",
+    "family": "shifted_exponential",
+    "seed_index": 0,
+    "n": 2000,
+    "train_seed": 851001,
+    "test_seed": 5851001,
+    "test_n": 2000
+  },
+  {
+    "id": "W027",
+    "family": "shifted_exponential",
+    "seed_index": 1,
+    "n": 256,
+    "train_seed": 851100,
+    "test_seed": 5851100,
+    "test_n": 2000
+  },
+  {
+    "id": "W028",
+    "family": "shifted_exponential",
+    "seed_index": 1,
+    "n": 2000,
+    "train_seed": 851101,
+    "test_seed": 5851101,
+    "test_n": 2000
+  },
+  {
+    "id": "W029",
+    "family": "shifted_exponential",
+    "seed_index": 2,
+    "n": 256,
+    "train_seed": 851200,
+    "test_seed": 5851200,
+    "test_n": 2000
+  },
+  {
+    "id": "W030",
+    "family": "shifted_exponential",
+    "seed_index": 2,
+    "n": 2000,
+    "train_seed": 851201,
+    "test_seed": 5851201,
+    "test_n": 2000
+  },
+  {
+    "id": "W031",
+    "family": "shifted_exponential",
+    "seed_index": 3,
+    "n": 256,
+    "train_seed": 851300,
+    "test_seed": 5851300,
+    "test_n": 2000
+  },
+  {
+    "id": "W032",
+    "family": "shifted_exponential",
+    "seed_index": 3,
+    "n": 2000,
+    "train_seed": 851301,
+    "test_seed": 5851301,
+    "test_n": 2000
+  },
+  {
+    "id": "W033",
+    "family": "shifted_exponential",
+    "seed_index": 4,
+    "n": 256,
+    "train_seed": 851400,
+    "test_seed": 5851400,
+    "test_n": 2000
+  },
+  {
+    "id": "W034",
+    "family": "shifted_exponential",
+    "seed_index": 4,
+    "n": 2000,
+    "train_seed": 851401,
+    "test_seed": 5851401,
+    "test_n": 2000
+  },
+  {
+    "id": "W035",
+    "family": "shifted_exponential",
+    "seed_index": 5,
+    "n": 256,
+    "train_seed": 851500,
+    "test_seed": 5851500,
+    "test_n": 2000
+  },
+  {
+    "id": "W036",
+    "family": "shifted_exponential",
+    "seed_index": 5,
+    "n": 2000,
+    "train_seed": 851501,
+    "test_seed": 5851501,
+    "test_n": 2000
+  },
+  {
+    "id": "W037",
+    "family": "shifted_exponential",
+    "seed_index": 6,
+    "n": 256,
+    "train_seed": 851600,
+    "test_seed": 5851600,
+    "test_n": 2000
+  },
+  {
+    "id": "W038",
+    "family": "shifted_exponential",
+    "seed_index": 6,
+    "n": 2000,
+    "train_seed": 851601,
+    "test_seed": 5851601,
+    "test_n": 2000
+  },
+  {
+    "id": "W039",
+    "family": "shifted_exponential",
+    "seed_index": 7,
+    "n": 256,
+    "train_seed": 851700,
+    "test_seed": 5851700,
+    "test_n": 2000
+  },
+  {
+    "id": "W040",
+    "family": "shifted_exponential",
+    "seed_index": 7,
+    "n": 2000,
+    "train_seed": 851701,
+    "test_seed": 5851701,
+    "test_n": 2000
+  },
+  {
+    "id": "W041",
+    "family": "shifted_exponential",
+    "seed_index": 8,
+    "n": 256,
+    "train_seed": 851800,
+    "test_seed": 5851800,
+    "test_n": 2000
+  },
+  {
+    "id": "W042",
+    "family": "shifted_exponential",
+    "seed_index": 8,
+    "n": 2000,
+    "train_seed": 851801,
+    "test_seed": 5851801,
+    "test_n": 2000
+  },
+  {
+    "id": "W043",
+    "family": "shifted_exponential",
+    "seed_index": 9,
+    "n": 256,
+    "train_seed": 851900,
+    "test_seed": 5851900,
+    "test_n": 2000
+  },
+  {
+    "id": "W044",
+    "family": "shifted_exponential",
+    "seed_index": 9,
+    "n": 2000,
+    "train_seed": 851901,
+    "test_seed": 5851901,
+    "test_n": 2000
+  },
+  {
+    "id": "W045",
+    "family": "shifted_exponential",
+    "seed_index": 10,
+    "n": 256,
+    "train_seed": 852000,
+    "test_seed": 5852000,
+    "test_n": 2000
+  },
+  {
+    "id": "W046",
+    "family": "shifted_exponential",
+    "seed_index": 10,
+    "n": 2000,
+    "train_seed": 852001,
+    "test_seed": 5852001,
+    "test_n": 2000
+  },
+  {
+    "id": "W047",
+    "family": "shifted_exponential",
+    "seed_index": 11,
+    "n": 256,
+    "train_seed": 852100,
+    "test_seed": 5852100,
+    "test_n": 2000
+  },
+  {
+    "id": "W048",
+    "family": "shifted_exponential",
+    "seed_index": 11,
+    "n": 2000,
+    "train_seed": 852101,
+    "test_seed": 5852101,
+    "test_n": 2000
+  },
+  {
+    "id": "W049",
+    "family": "uniform",
+    "seed_index": 0,
+    "n": 256,
+    "train_seed": 861000,
+    "test_seed": 5861000,
+    "test_n": 2000
+  },
+  {
+    "id": "W050",
+    "family": "uniform",
+    "seed_index": 0,
+    "n": 2000,
+    "train_seed": 861001,
+    "test_seed": 5861001,
+    "test_n": 2000
+  },
+  {
+    "id": "W051",
+    "family": "uniform",
+    "seed_index": 1,
+    "n": 256,
+    "train_seed": 861100,
+    "test_seed": 5861100,
+    "test_n": 2000
+  },
+  {
+    "id": "W052",
+    "family": "uniform",
+    "seed_index": 1,
+    "n": 2000,
+    "train_seed": 861101,
+    "test_seed": 5861101,
+    "test_n": 2000
+  },
+  {
+    "id": "W053",
+    "family": "uniform",
+    "seed_index": 2,
+    "n": 256,
+    "train_seed": 861200,
+    "test_seed": 5861200,
+    "test_n": 2000
+  },
+  {
+    "id": "W054",
+    "family": "uniform",
+    "seed_index": 2,
+    "n": 2000,
+    "train_seed": 861201,
+    "test_seed": 5861201,
+    "test_n": 2000
+  },
+  {
+    "id": "W055",
+    "family": "uniform",
+    "seed_index": 3,
+    "n": 256,
+    "train_seed": 861300,
+    "test_seed": 5861300,
+    "test_n": 2000
+  },
+  {
+    "id": "W056",
+    "family": "uniform",
+    "seed_index": 3,
+    "n": 2000,
+    "train_seed": 861301,
+    "test_seed": 5861301,
+    "test_n": 2000
+  },
+  {
+    "id": "W057",
+    "family": "uniform",
+    "seed_index": 4,
+    "n": 256,
+    "train_seed": 861400,
+    "test_seed": 5861400,
+    "test_n": 2000
+  },
+  {
+    "id": "W058",
+    "family": "uniform",
+    "seed_index": 4,
+    "n": 2000,
+    "train_seed": 861401,
+    "test_seed": 5861401,
+    "test_n": 2000
+  },
+  {
+    "id": "W059",
+    "family": "uniform",
+    "seed_index": 5,
+    "n": 256,
+    "train_seed": 861500,
+    "test_seed": 5861500,
+    "test_n": 2000
+  },
+  {
+    "id": "W060",
+    "family": "uniform",
+    "seed_index": 5,
+    "n": 2000,
+    "train_seed": 861501,
+    "test_seed": 5861501,
+    "test_n": 2000
+  },
+  {
+    "id": "W061",
+    "family": "uniform",
+    "seed_index": 6,
+    "n": 256,
+    "train_seed": 861600,
+    "test_seed": 5861600,
+    "test_n": 2000
+  },
+  {
+    "id": "W062",
+    "family": "uniform",
+    "seed_index": 6,
+    "n": 2000,
+    "train_seed": 861601,
+    "test_seed": 5861601,
+    "test_n": 2000
+  },
+  {
+    "id": "W063",
+    "family": "uniform",
+    "seed_index": 7,
+    "n": 256,
+    "train_seed": 861700,
+    "test_seed": 5861700,
+    "test_n": 2000
+  },
+  {
+    "id": "W064",
+    "family": "uniform",
+    "seed_index": 7,
+    "n": 2000,
+    "train_seed": 861701,
+    "test_seed": 5861701,
+    "test_n": 2000
+  },
+  {
+    "id": "W065",
+    "family": "uniform",
+    "seed_index": 8,
+    "n": 256,
+    "train_seed": 861800,
+    "test_seed": 5861800,
+    "test_n": 2000
+  },
+  {
+    "id": "W066",
+    "family": "uniform",
+    "seed_index": 8,
+    "n": 2000,
+    "train_seed": 861801,
+    "test_seed": 5861801,
+    "test_n": 2000
+  },
+  {
+    "id": "W067",
+    "family": "uniform",
+    "seed_index": 9,
+    "n": 256,
+    "train_seed": 861900,
+    "test_seed": 5861900,
+    "test_n": 2000
+  },
+  {
+    "id": "W068",
+    "family": "uniform",
+    "seed_index": 9,
+    "n": 2000,
+    "train_seed": 861901,
+    "test_seed": 5861901,
+    "test_n": 2000
+  },
+  {
+    "id": "W069",
+    "family": "uniform",
+    "seed_index": 10,
+    "n": 256,
+    "train_seed": 862000,
+    "test_seed": 5862000,
+    "test_n": 2000
+  },
+  {
+    "id": "W070",
+    "family": "uniform",
+    "seed_index": 10,
+    "n": 2000,
+    "train_seed": 862001,
+    "test_seed": 5862001,
+    "test_n": 2000
+  },
+  {
+    "id": "W071",
+    "family": "uniform",
+    "seed_index": 11,
+    "n": 256,
+    "train_seed": 862100,
+    "test_seed": 5862100,
+    "test_n": 2000
+  },
+  {
+    "id": "W072",
+    "family": "uniform",
+    "seed_index": 11,
+    "n": 2000,
+    "train_seed": 862101,
+    "test_seed": 5862101,
+    "test_n": 2000
+  },
+  {
+    "id": "W073",
+    "family": "mixture",
+    "seed_index": 0,
+    "n": 256,
+    "train_seed": 871000,
+    "test_seed": 5871000,
+    "test_n": 2000
+  },
+  {
+    "id": "W074",
+    "family": "mixture",
+    "seed_index": 0,
+    "n": 2000,
+    "train_seed": 871001,
+    "test_seed": 5871001,
+    "test_n": 2000
+  },
+  {
+    "id": "W075",
+    "family": "mixture",
+    "seed_index": 1,
+    "n": 256,
+    "train_seed": 871100,
+    "test_seed": 5871100,
+    "test_n": 2000
+  },
+  {
+    "id": "W076",
+    "family": "mixture",
+    "seed_index": 1,
+    "n": 2000,
+    "train_seed": 871101,
+    "test_seed": 5871101,
+    "test_n": 2000
+  },
+  {
+    "id": "W077",
+    "family": "mixture",
+    "seed_index": 2,
+    "n": 256,
+    "train_seed": 871200,
+    "test_seed": 5871200,
+    "test_n": 2000
+  },
+  {
+    "id": "W078",
+    "family": "mixture",
+    "seed_index": 2,
+    "n": 2000,
+    "train_seed": 871201,
+    "test_seed": 5871201,
+    "test_n": 2000
+  },
+  {
+    "id": "W079",
+    "family": "mixture",
+    "seed_index": 3,
+    "n": 256,
+    "train_seed": 871300,
+    "test_seed": 5871300,
+    "test_n": 2000
+  },
+  {
+    "id": "W080",
+    "family": "mixture",
+    "seed_index": 3,
+    "n": 2000,
+    "train_seed": 871301,
+    "test_seed": 5871301,
+    "test_n": 2000
+  },
+  {
+    "id": "W081",
+    "family": "mixture",
+    "seed_index": 4,
+    "n": 256,
+    "train_seed": 871400,
+    "test_seed": 5871400,
+    "test_n": 2000
+  },
+  {
+    "id": "W082",
+    "family": "mixture",
+    "seed_index": 4,
+    "n": 2000,
+    "train_seed": 871401,
+    "test_seed": 5871401,
+    "test_n": 2000
+  },
+  {
+    "id": "W083",
+    "family": "mixture",
+    "seed_index": 5,
+    "n": 256,
+    "train_seed": 871500,
+    "test_seed": 5871500,
+    "test_n": 2000
+  },
+  {
+    "id": "W084",
+    "family": "mixture",
+    "seed_index": 5,
+    "n": 2000,
+    "train_seed": 871501,
+    "test_seed": 5871501,
+    "test_n": 2000
+  },
+  {
+    "id": "W085",
+    "family": "mixture",
+    "seed_index": 6,
+    "n": 256,
+    "train_seed": 871600,
+    "test_seed": 5871600,
+    "test_n": 2000
+  },
+  {
+    "id": "W086",
+    "family": "mixture",
+    "seed_index": 6,
+    "n": 2000,
+    "train_seed": 871601,
+    "test_seed": 5871601,
+    "test_n": 2000
+  },
+  {
+    "id": "W087",
+    "family": "mixture",
+    "seed_index": 7,
+    "n": 256,
+    "train_seed": 871700,
+    "test_seed": 5871700,
+    "test_n": 2000
+  },
+  {
+    "id": "W088",
+    "family": "mixture",
+    "seed_index": 7,
+    "n": 2000,
+    "train_seed": 871701,
+    "test_seed": 5871701,
+    "test_n": 2000
+  },
+  {
+    "id": "W089",
+    "family": "mixture",
+    "seed_index": 8,
+    "n": 256,
+    "train_seed": 871800,
+    "test_seed": 5871800,
+    "test_n": 2000
+  },
+  {
+    "id": "W090",
+    "family": "mixture",
+    "seed_index": 8,
+    "n": 2000,
+    "train_seed": 871801,
+    "test_seed": 5871801,
+    "test_n": 2000
+  },
+  {
+    "id": "W091",
+    "family": "mixture",
+    "seed_index": 9,
+    "n": 256,
+    "train_seed": 871900,
+    "test_seed": 5871900,
+    "test_n": 2000
+  },
+  {
+    "id": "W092",
+    "family": "mixture",
+    "seed_index": 9,
+    "n": 2000,
+    "train_seed": 871901,
+    "test_seed": 5871901,
+    "test_n": 2000
+  },
+  {
+    "id": "W093",
+    "family": "mixture",
+    "seed_index": 10,
+    "n": 256,
+    "train_seed": 872000,
+    "test_seed": 5872000,
+    "test_n": 2000
+  },
+  {
+    "id": "W094",
+    "family": "mixture",
+    "seed_index": 10,
+    "n": 2000,
+    "train_seed": 872001,
+    "test_seed": 5872001,
+    "test_n": 2000
+  },
+  {
+    "id": "W095",
+    "family": "mixture",
+    "seed_index": 11,
+    "n": 256,
+    "train_seed": 872100,
+    "test_seed": 5872100,
+    "test_n": 2000
+  },
+  {
+    "id": "W096",
+    "family": "mixture",
+    "seed_index": 11,
+    "n": 2000,
+    "train_seed": 872101,
+    "test_seed": 5872101,
+    "test_n": 2000
+  },
+  {
+    "id": "W097",
+    "family": "quantized_exponential",
+    "seed_index": 0,
+    "n": 256,
+    "train_seed": 881000,
+    "test_seed": 5881000,
+    "test_n": 2000
+  },
+  {
+    "id": "W098",
+    "family": "quantized_exponential",
+    "seed_index": 0,
+    "n": 2000,
+    "train_seed": 881001,
+    "test_seed": 5881001,
+    "test_n": 2000
+  },
+  {
+    "id": "W099",
+    "family": "quantized_exponential",
+    "seed_index": 1,
+    "n": 256,
+    "train_seed": 881100,
+    "test_seed": 5881100,
+    "test_n": 2000
+  },
+  {
+    "id": "W100",
+    "family": "quantized_exponential",
+    "seed_index": 1,
+    "n": 2000,
+    "train_seed": 881101,
+    "test_seed": 5881101,
+    "test_n": 2000
+  },
+  {
+    "id": "W101",
+    "family": "quantized_exponential",
+    "seed_index": 2,
+    "n": 256,
+    "train_seed": 881200,
+    "test_seed": 5881200,
+    "test_n": 2000
+  },
+  {
+    "id": "W102",
+    "family": "quantized_exponential",
+    "seed_index": 2,
+    "n": 2000,
+    "train_seed": 881201,
+    "test_seed": 5881201,
+    "test_n": 2000
+  },
+  {
+    "id": "W103",
+    "family": "quantized_exponential",
+    "seed_index": 3,
+    "n": 256,
+    "train_seed": 881300,
+    "test_seed": 5881300,
+    "test_n": 2000
+  },
+  {
+    "id": "W104",
+    "family": "quantized_exponential",
+    "seed_index": 3,
+    "n": 2000,
+    "train_seed": 881301,
+    "test_seed": 5881301,
+    "test_n": 2000
+  },
+  {
+    "id": "W105",
+    "family": "quantized_exponential",
+    "seed_index": 4,
+    "n": 256,
+    "train_seed": 881400,
+    "test_seed": 5881400,
+    "test_n": 2000
+  },
+  {
+    "id": "W106",
+    "family": "quantized_exponential",
+    "seed_index": 4,
+    "n": 2000,
+    "train_seed": 881401,
+    "test_seed": 5881401,
+    "test_n": 2000
+  },
+  {
+    "id": "W107",
+    "family": "quantized_exponential",
+    "seed_index": 5,
+    "n": 256,
+    "train_seed": 881500,
+    "test_seed": 5881500,
+    "test_n": 2000
+  },
+  {
+    "id": "W108",
+    "family": "quantized_exponential",
+    "seed_index": 5,
+    "n": 2000,
+    "train_seed": 881501,
+    "test_seed": 5881501,
+    "test_n": 2000
+  },
+  {
+    "id": "W109",
+    "family": "quantized_exponential",
+    "seed_index": 6,
+    "n": 256,
+    "train_seed": 881600,
+    "test_seed": 5881600,
+    "test_n": 2000
+  },
+  {
+    "id": "W110",
+    "family": "quantized_exponential",
+    "seed_index": 6,
+    "n": 2000,
+    "train_seed": 881601,
+    "test_seed": 5881601,
+    "test_n": 2000
+  },
+  {
+    "id": "W111",
+    "family": "quantized_exponential",
+    "seed_index": 7,
+    "n": 256,
+    "train_seed": 881700,
+    "test_seed": 5881700,
+    "test_n": 2000
+  },
+  {
+    "id": "W112",
+    "family": "quantized_exponential",
+    "seed_index": 7,
+    "n": 2000,
+    "train_seed": 881701,
+    "test_seed": 5881701,
+    "test_n": 2000
+  },
+  {
+    "id": "W113",
+    "family": "quantized_exponential",
+    "seed_index": 8,
+    "n": 256,
+    "train_seed": 881800,
+    "test_seed": 5881800,
+    "test_n": 2000
+  },
+  {
+    "id": "W114",
+    "family": "quantized_exponential",
+    "seed_index": 8,
+    "n": 2000,
+    "train_seed": 881801,
+    "test_seed": 5881801,
+    "test_n": 2000
+  },
+  {
+    "id": "W115",
+    "family": "quantized_exponential",
+    "seed_index": 9,
+    "n": 256,
+    "train_seed": 881900,
+    "test_seed": 5881900,
+    "test_n": 2000
+  },
+  {
+    "id": "W116",
+    "family": "quantized_exponential",
+    "seed_index": 9,
+    "n": 2000,
+    "train_seed": 881901,
+    "test_seed": 5881901,
+    "test_n": 2000
+  },
+  {
+    "id": "W117",
+    "family": "quantized_exponential",
+    "seed_index": 10,
+    "n": 256,
+    "train_seed": 882000,
+    "test_seed": 5882000,
+    "test_n": 2000
+  },
+  {
+    "id": "W118",
+    "family": "quantized_exponential",
+    "seed_index": 10,
+    "n": 2000,
+    "train_seed": 882001,
+    "test_seed": 5882001,
+    "test_n": 2000
+  },
+  {
+    "id": "W119",
+    "family": "quantized_exponential",
+    "seed_index": 11,
+    "n": 256,
+    "train_seed": 882100,
+    "test_seed": 5882100,
+    "test_n": 2000
+  },
+  {
+    "id": "W120",
+    "family": "quantized_exponential",
+    "seed_index": 11,
+    "n": 2000,
+    "train_seed": 882101,
+    "test_seed": 5882101,
+    "test_n": 2000
+  }
+]

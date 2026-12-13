@@ -1,0 +1,20 @@
+[
+  {
+    "file": "evaluated.json",
+    "sha256": "d48d88f2d39cf9496ac79da4cb56089125bcc6056de1a64e7fc54e528be2f5d4",
+    "bytes": 151585,
+    "identical": true
+  },
+  {
+    "file": "samples.json",
+    "sha256": "405231840819ad200c4347b220c66217be45fc6a07f31e10a3bb909537e3712b",
+    "bytes": 5924048,
+    "identical": true
+  },
+  {
+    "file": "summary.json",
+    "sha256": "d1a40b155843fbf556f01d512c7d837e3b5483ff43aa0e3421c0f15485517b40",
+    "bytes": 2831,
+    "identical": true
+  }
+]

@@ -1,0 +1,6 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {diagnose,parseInput,predict} from './website/calc.mjs';
+const samples=JSON.parse(fs.readFileSync('results/first/samples.json')),rows=JSON.parse(fs.readFileSync('results/first/evaluated.json'));
+function close(a,b){if(a&&typeof a==='object'){assert.deepEqual(Object.keys(a).sort(),Object.keys(b).sort());for(const k of Object.keys(a))close(a[k],b[k]);}else if(typeof a==='number'){assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(a),Math.abs(b)),`${a} != ${b}`);}else assert.equal(a,b);}
+for(let i=0;i<120;i++){const x=samples[i].train,d=diagnose(x),r=rows[i];close(d,r.diagnostics);for(const m of Object.keys(r.predictions))close(r.thresholds.map(t=>predict(m,t,d,x)),r.predictions[m]);}
+for(const bad of['','1,2,3',Array(20).fill('1abc').join(','),Array(20).fill('-1').join(','),Array(20).fill('0').join(','),Array(20).fill('Infinity').join(',')])assert.throws(()=>parseInput(bad));assert.equal(parseInput(Array(20).fill('1e-3').join(',')).length,20);assert.equal(diagnose(Array(400).fill(1)).accepted,false);
+console.log('Browser math matches120frozen windows/all2400predictions; malformed,empty,short,negative,zero,infinite and degenerate inputs checked.');
